@@ -10,13 +10,8 @@
 把仓库克隆到 Claude 的 skills 目录：
 
 ```bash
-# Windows (Git Bash / WSL)
-git clone https://github.com/Whikiss/XDU-computer-composition.skill.git \
-    "$USERPROFILE/.claude/skills/computer-composition"
-
-# macOS / Linux
-git clone https://github.com/Whikiss/XDU-computer-composition.skill.git \
-    ~/.claude/skills/computer-composition
+# Windows (shell)
+cd "$env:USERPROFILE\.claude\skills"; git clone https://github.com/Whikiss/XDU-computer-composition.skill.git
 ```
 
 下次启动 Claude Code 即可使用。常见触发关键词：「计组」「Booth 法」「IEEE 754」「补码」「微指令」「Cache 映射」「霍夫曼编码」「寻址方式」「汇编」等。
@@ -86,7 +81,7 @@ computer-composition/
 
 ## 致谢
 
-- 概念卡片与解题模板的整理思路参考了往届同学的笔记（`学长资料` 中的 `summary.md` 与 `instructor_manual.md`）
+- 概念卡片与解题模板的整理思路参考了往届同学的笔记
 - 不包含原始资料文件本身
 
 ## 许可
