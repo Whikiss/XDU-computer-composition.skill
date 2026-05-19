@@ -1,4 +1,4 @@
-# computer-composition
+# 西电软工《计组Ⅰ》. SKILL
 
 西安电子科技大学《计算机组成与结构 I》课程的 Claude 技能（Skill），为 Claude Code 与 Claude.ai 提供两类能力：
 
@@ -11,11 +11,11 @@
 
 ```bash
 # Windows (Git Bash / WSL)
-git clone https://github.com/<你的用户名>/computer-composition.git \
+git clone https://github.com/Whikiss/XDU-computer-composition.skill.git \
     "$USERPROFILE/.claude/skills/computer-composition"
 
 # macOS / Linux
-git clone https://github.com/<你的用户名>/computer-composition.git \
+git clone https://github.com/Whikiss/XDU-computer-composition.skill.git \
     ~/.claude/skills/computer-composition
 ```
 
